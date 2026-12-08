@@ -1,11 +1,11 @@
 # House Blend releases
 
-Downloads and update files for **House Blend**, by Prolific Studio — Windows apps and games on a Mac.
+Downloads and update files for **House Blend**: Windows apps and games on a Mac.
 Website: https://houseblend.app
 
 - **Install:** download `HouseBlend.dmg` from the [latest release](https://github.com/houseblendapp/house-blend-releases/releases/latest)
   (or https://houseblend.app/download/), open it and drag House Blend to Applications. House Blend is signed with
-  Prolific Studio's Developer ID and notarized by Apple. Each release lists the DMG's SHA-256.
+  our Apple Developer ID and notarized by Apple. Each release lists the DMG's SHA-256. Latest: Beta 1.4 (build 1979, 8 December 2026).
 - **Updates** come to House Blend by itself through `https://houseblend.app/releases/<channel>/manifest.json`
   (signed manifests; the `channel-beta` pre-release holds the current beta channel files).
 - **Beta:** House Blend is in beta and free to use until version 1.0. From 1.0, every Mac gets a 30-day trial, then
